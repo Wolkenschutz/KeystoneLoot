@@ -1,5 +1,11 @@
 # Changelog
 
+## 2.19.2 - 2026-12-01
+
+### Other Changes
+
+- Update data files and TOC version
+
 ## 2.19.1 - 2026-10-29
 
 ### Other Changes
