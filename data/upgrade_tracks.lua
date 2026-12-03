@@ -1,8 +1,8 @@
 local AddonName, KeystoneLoot = ...;
 
 -- Generated automatically by KeystoneLoot Updater v2.0.4
--- Timestamp: 2026-12-01 22:51:22
--- WoW Build: 12.1.7 (71138)
+-- Timestamp: 2026-12-02 12:41:40
+-- WoW Build: 12.1.7 (71240)
 -- Season: 17
 -- WARNING: This file is auto-generated - manual changes will be overwritten!
 
