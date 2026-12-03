@@ -68,8 +68,14 @@ function KeystoneLootFrameMixin:OnEvent(event, ...)
     if (event == "ACTIVE_TALENT_GROUP_CHANGED") then
         self:SyncSpecFilter();
         return;
-    elseif (event == "BAG_UPDATE_DELAYED" or event == "PLAYER_EQUIPMENT_CHANGED" or event == "ITEM_DATA_LOAD_RESULT") then
+    elseif (event == "BAG_UPDATE_DELAYED" or event == "PLAYER_EQUIPMENT_CHANGED") then
         self:RefreshOwnedIcons();
+        return;
+    elseif (event == "ITEM_DATA_LOAD_RESULT") then
+        local itemId, success = ...;
+        if (Owned:OnItemDataLoaded(itemId, success)) then
+            self:RefreshOwnedIcons();
+        end
         return;
     elseif (event == "BONUS_ROLL_RESULT") then
         local rewardType, rewardLink = ...;

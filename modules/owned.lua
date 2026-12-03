@@ -14,6 +14,7 @@ for order, entry in ipairs(KeystoneLoot.TrackStrings) do
 end
 
 local trackIds = {};
+local pendingItemIds = {};
 
 -- Counts rather than using C_Item.IsEquippedItem: two one-handers of the same item can be worn at once.
 local function GetEquippedCount(itemId)
@@ -90,6 +91,7 @@ local function AddLocation(target, location)
     end
 
     if (not C_Item.IsItemDataCached(location)) then
+        pendingItemIds[itemId] = true;
         C_Item.RequestLoadItemData(location);
         return;
     end
@@ -131,6 +133,16 @@ function Owned:RefreshTracks()
     for itemId, trackId in pairs(bankTracks) do
         AddTrack(trackIds, itemId, trackId);
     end
+end
+
+function Owned:OnItemDataLoaded(itemId, success)
+    if (not pendingItemIds[itemId]) then
+        return false;
+    end
+
+    pendingItemIds[itemId] = nil;
+
+    return success;
 end
 
 function Owned:HasTrack(itemId)
