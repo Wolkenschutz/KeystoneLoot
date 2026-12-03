@@ -66,7 +66,6 @@ L["Removes all favorites of the selected character."] = "移除所選角色的�
 L["Removes the selected character and all of its data."] = "移除所選角色及其所有資料。";
 L["Cannot delete the currently logged in character."] = "無法刪除目前登入的角色。";
 L["This character is hidden."] = "此角色已被隱藏。";
-L["Wide mode"] = "寬屏模式";
 L["Drop notification (favorites)"] = "掉落提醒（最愛）";
 L["Reminds you on dungeon entry if your loot spec doesn't match your favorites, or if switching it could increase your chances of getting them."] = "進入地城時，若拾取專精與最愛不符或切換專精可提高獲得機率，則發出提醒。";
 L["If you have no favorites in a dungeon, shows you the loot spec that lets items drop for you which your group members have marked as favorites. Only works if other group members also have this addon."] = "當你在某地城沒有最愛時，顯示可以讓隊伍成員標記為最愛的物品掉落給你的拾取專精。僅當其他隊伍成員也安裝了此插件時才有效。";

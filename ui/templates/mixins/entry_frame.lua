@@ -62,13 +62,12 @@ function KeystoneLootEntryFrameMixin:Init(index, instance, lootTable, isLastEntr
         self.DungeonBG:SetDesaturated(false);
     end
 
-    -- Resize for wide mode (12 slots) or normal mode (6 slots)
-    local wideMode = DB:Get("settings.wideMode");
-    local numSlots = wideMode and 12 or 6;
+    local width = DB:Get("settings.windowWidth");
+    local numSlots = 6 + (width - 500) / 38;
 
-    self:SetWidth(wideMode and 714 or 486);
-    self.IconScrollBox:SetWidth(wideMode and 458 or 230);
-    self.Divider:SetWidth(wideMode and 688 or 460);
+    self:SetWidth(width - 14);
+    self.IconScrollBox:SetWidth(width - 270);
+    self.Divider:SetWidth(width - 40);
 
     -- Adds fake entries to always fill all slots
     local dataProvider = CreateDataProvider();

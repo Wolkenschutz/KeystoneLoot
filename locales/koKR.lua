@@ -66,7 +66,6 @@ L["Removes all favorites of the selected character."] = "선택한 캐릭터의 
 L["Removes the selected character and all of its data."] = "선택한 캐릭터와 모든 데이터를 제거합니다.";
 L["Cannot delete the currently logged in character."] = "현재 로그인한 캐릭터는 삭제할 수 없습니다.";
 L["This character is hidden."] = "이 캐릭터는 숨겨져 있습니다.";
-L["Wide mode"] = "넓은 모드";
 L["Drop notification (favorites)"] = "드롭 알림 (즐겨찾기)";
 L["Reminds you on dungeon entry if your loot spec doesn't match your favorites, or if switching it could increase your chances of getting them."] = "던전 입장 시 전리품 전문화가 즐겨찾기와 맞지 않거나 변경 시 획득 확률이 높아질 경우 알려줍니다.";
 L["If you have no favorites in a dungeon, shows you the loot spec that lets items drop for you which your group members have marked as favorites. Only works if other group members also have this addon."] = "던전에 즐겨찾기가 없으면, 그룹원이 즐겨찾기로 표시한 아이템이 당신에게 드롭될 수 있는 전리품 전문화를 보여줍니다. 다른 그룹원도 이 애드온을 설치한 경우에만 작동합니다.";

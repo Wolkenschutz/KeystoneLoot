@@ -66,7 +66,6 @@ L["Removes all favorites of the selected character."] = "Удаляет все �
 L["Removes the selected character and all of its data."] = "Удаляет выбранного персонажа и все его данные.";
 L["Cannot delete the currently logged in character."] = "Невозможно удалить персонажа, под которым выполнен вход.";
 L["This character is hidden."] = "Этот персонаж скрыт.";
-L["Wide mode"] = "Широкий режим";
 L["Drop notification (favorites)"] = "Уведомление о выпадении (избранное)";
 L["Reminds you on dungeon entry if your loot spec doesn't match your favorites, or if switching it could increase your chances of getting them."] = "Напоминает при входе в подземелье, если Ваша специализация добычи не соответствует избранному или смена специализации может повысить шанс получить нужные предметы.";
 L["If you have no favorites in a dungeon, shows you the loot spec that lets items drop for you which your group members have marked as favorites. Only works if other group members also have this addon."] = "Если у Вас нет избранного в подземелье, показывает специализацию добычи, при которой Вам могут выпасть предметы, добавленные участниками Вашей группы в избранное. Работает только если у других участников группы тоже установлен этот аддон.";

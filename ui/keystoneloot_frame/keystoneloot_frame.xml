@@ -74,6 +74,11 @@
                     <Anchor point="TOPRIGHT" relativePoint="TOPLEFT" x="10" y="-40"/>
                 </Anchors>
             </Frame>
+            <Button parentKey="ResizeButton" frameLevel="510" inherits="PanelResizeButtonTemplate">
+                <Anchors>
+                    <Anchor point="BOTTOMRIGHT" x="-4" y="4"/>
+                </Anchors>
+            </Button>
             <Button parentKey="FooterButton">
                 <Size y="20" x="500"/>
                 <Anchors>

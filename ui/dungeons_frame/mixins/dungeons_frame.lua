@@ -28,7 +28,7 @@ function KeystoneLootDungeonsFrameMixin:Init()
     DB:AddObserver("ui.selectedTab", OnChanged);
     DB:AddObserver("settings.highlighting.*", OnChanged);
     DB:AddObserver("settings.hideOtherItems", OnChanged);
-    DB:AddObserver("settings.wideMode", OnChanged);
+    DB:AddObserver("settings.windowWidth", OnChanged);
     DB:AddObserver("settings.multiSlotFilter", OnChanged);
     DB:AddObserver("settings.slotName", OnChanged);
     DB:AddObserver("voidcore", function()
@@ -67,7 +67,7 @@ end
 function KeystoneLootDungeonsFrameMixin:Refresh()
     self.entryPool:ReleaseAll();
 
-    self:SetWidth(DB:Get("settings.wideMode") and 728 or 500);
+    self:SetWidth(DB:Get("settings.windowWidth"));
 
     local height = 0;
     height = height + 60; -- margin top

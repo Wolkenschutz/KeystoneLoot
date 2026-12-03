@@ -66,7 +66,6 @@ L["Removes all favorites of the selected character."] = "Elimina todos los favor
 L["Removes the selected character and all of its data."] = "Elimina el personaje seleccionado y todos sus datos.";
 L["Cannot delete the currently logged in character."] = "No se puede eliminar el personaje con sesión iniciada actualmente.";
 L["This character is hidden."] = "Este personaje está oculto.";
-L["Wide mode"] = "Modo amplio";
 L["Drop notification (favorites)"] = "Alerta de botín (favoritos)";
 L["Reminds you on dungeon entry if your loot spec doesn't match your favorites, or if switching it could increase your chances of getting them."] = "Te recuerda al entrar a una mazmorra si tu especialización de botín no coincide con tus favoritos o si cambiarla podría aumentar tus posibilidades de obtenerlos.";
 L["If you have no favorites in a dungeon, shows you the loot spec that lets items drop for you which your group members have marked as favorites. Only works if other group members also have this addon."] = "Si no tienes favoritos en una mazmorra, te muestra la especialización de botín con la que pueden caerte objetos que los miembros de tu grupo han marcado como favoritos. Solo funciona si otros miembros del grupo también tienen este addon.";

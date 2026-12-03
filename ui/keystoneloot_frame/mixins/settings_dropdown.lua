@@ -275,7 +275,6 @@ function KeystoneLootSettingsDropdownMixin:Init()
         generalMenu:CreateDivider();
         CreateSettingCheckbox(generalMenu, L['Hide "Other" in All Slots'], "settings.hideOtherItems");
         CreateSettingCheckbox(generalMenu, L["Multiple slot filtering"], "settings.multiSlotFilter");
-        CreateSettingCheckbox(generalMenu, L["Wide mode"], "settings.wideMode");
 
         generalMenu:CreateDivider();
         local rescanButton = generalMenu:CreateButton(L["Rescan bonus rolls"]);

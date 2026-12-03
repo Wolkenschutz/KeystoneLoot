@@ -7,7 +7,7 @@ local DB = KeystoneLoot.DB;
 local CURRENT_SEASON = KeystoneLoot.Config.season;
 local DEFAULT_WHISPER_MESSAGE = KeystoneLoot.Config.whisperMessage;
 
-local DB_VERSION = 20;
+local DB_VERSION = 21;
 local CHAR_DB_VERSION = 5;
 
 local observers = {};
@@ -171,6 +171,11 @@ function DB:MigrateGlobalDB(fromVersion)
 
     if (fromVersion == 19) then
         KeystoneLootDB.settings.favoriteIcon = KeystoneLootDB.settings.favoriteIcon and "BOTTOMLEFT";
+    end
+
+    if (fromVersion == 20) then
+        KeystoneLootDB.settings.windowWidth = KeystoneLootDB.settings.wideMode and 728 or 500;
+        KeystoneLootDB.settings.wideMode = nil;
     end
 end
 
