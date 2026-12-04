@@ -1,5 +1,20 @@
 # Changelog
 
+## 2.19.3 - 2026-12-04
+
+### Bugfixes
+
+- Baggins integration
+- Item buttons no longer react to item data loaded by other addons
+
+### Improvements
+
+- Replace wide mode with a resizable window
+
+### Other Changes
+
+- Update data files
+
 ## 2.19.2 - 2026-12-01
 
 ### Other Changes
