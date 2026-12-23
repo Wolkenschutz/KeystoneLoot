@@ -1,5 +1,11 @@
 # Changelog
 
+## 2.19.4 - 2026-12-23
+
+### Other Changes
+
+- Update ruRU.lua
+
 ## 2.19.3 - 2026-12-04
 
 ### Bugfixes
@@ -558,7 +564,7 @@
 
 ### Other Changes
 
-- Show all raids stacked when total bosses <= 10
+- Show all raids stacked when total bosses \<= 10
 - Sort item by favorite, slot, id
 
 ## 2.1.1 - 2026-03-13
@@ -956,7 +962,7 @@
 
 ### New Feature
 
-- KeystoneLoot now includes raids. \o/
+- KeystoneLoot now includes raids. \\o/
 
 ### Bugfixes
 
